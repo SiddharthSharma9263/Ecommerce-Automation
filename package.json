@@ -1,0 +1,19 @@
+{
+  "name": "ecommerce-automation",
+  "version": "1.0.0",
+  "description": "End to End E-commerce Automation Framework",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:regression": "npx playwright test --grep @regression",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

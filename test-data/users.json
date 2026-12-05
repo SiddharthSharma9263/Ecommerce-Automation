@@ -1,0 +1,18 @@
+
+{
+    "validUser": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+
+    "customerDetails": {
+        "firstName": "Siddharth",
+        "lastName": "Sharma",
+        "postalCode": "110001"
+    },
+
+    "productDetails": {
+    "productName": "Sauce Labs Backpack",
+    "expectedProductCount": 6
+}
+}

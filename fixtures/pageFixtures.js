@@ -5,6 +5,8 @@ const LoginPage = require('../pages/LoginPage');
 const ProductsPage = require('../pages/ProductsPage');
 const CartPage = require('../pages/CartPage');
 const CheckoutPage = require('../pages/CheckoutPage');
+const AutomationPracticePage = require('../pages/AutomationPracticePage');
+const PlaywrightPracticePage = require('../pages/PlaywrightPracticePage');
 
 const test = base.extend({
 
@@ -38,6 +40,20 @@ const test = base.extend({
         const checkoutPage = new CheckoutPage(page);
 
         await use(checkoutPage);
+    },
+
+    automationPracticePage: async ({ page }, use) => {
+
+        const automationPracticePage = new AutomationPracticePage(page);
+
+        await use(automationPracticePage);
+    },
+
+    playwrightPracticePage: async ({ page }, use) => {
+
+        const playwrightPracticePage = new PlaywrightPracticePage(page);
+
+        await use(playwrightPracticePage);
     }
 
 });
